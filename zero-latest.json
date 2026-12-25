@@ -1,7 +1,7 @@
 {
- "version": "0.1.4",
+ "version": "0.1.5",
  "engine": "4.7.1",
- "url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.4/TheZeroProject-0.1.4-update.zip",
- "full_url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.4/TheZeroProject-0.1.4-full.zip",
- "notes": "صوت القائمة الرئيسية: «أنفاس المنشأة» (طنين عميق وصرير معدني بعيد)، والرياح أخفض بكثير.\nMain menu sound: \"the facility breathing\"; much quieter wind."
+ "url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.5/TheZeroProject-0.1.5-update.zip",
+ "full_url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.5/TheZeroProject-0.1.5-full.zip",
+ "notes": "تغيير الأزرار من الإعدادات، المصباح T، النزول أكثر X، جهاز الاتصال R، سرعة مشي وجري مثل PUBG، زر المصعد يعمل، سد فجوة المصعد.\nRebindable keys, flashlight T, go lower X, radio R, PUBG-like walk and run speeds, lift button works, lift gap closed."
 }
