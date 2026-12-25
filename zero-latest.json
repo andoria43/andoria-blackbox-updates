@@ -1,7 +1,7 @@
 {
- "version": "0.1.3",
+ "version": "0.1.4",
  "engine": "4.7.1",
- "url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.3/TheZeroProject-0.1.3-update.zip",
- "full_url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.3/TheZeroProject-0.1.3-full.zip",
- "notes": "إصلاح التحديث داخل اللعبة (كان يتوقف عند 100%)، ورياح القائمة الرئيسية أخفض بكثير.\nFix: in-game update finished downloading but never installed; much quieter wind on the main menu."
+ "url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.4/TheZeroProject-0.1.4-update.zip",
+ "full_url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.4/TheZeroProject-0.1.4-full.zip",
+ "notes": "صوت القائمة الرئيسية: «أنفاس المنشأة» (طنين عميق وصرير معدني بعيد)، والرياح أخفض بكثير.\nMain menu sound: \"the facility breathing\"; much quieter wind."
 }
