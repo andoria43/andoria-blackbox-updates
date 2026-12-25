@@ -1,7 +1,7 @@
 {
- "version": "0.1.7",
+ "version": "0.1.8",
  "engine": "4.7.1",
- "url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.7/TheZeroProject-0.1.7-update.zip",
- "full_url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.7/TheZeroProject-0.1.7-full.zip",
- "notes": "إصلاح نهائي لمصعد الخدمة: لا وميض في حواف الباب، الأبواب تدخل الحائط بالكامل، زر الاستدعاء يفتح ويغلق.\nService lift fixed for good: no edge flicker, doors fully inside the wall, call button opens and closes."
+ "url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.8/TheZeroProject-0.1.8-update.zip",
+ "full_url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.8/TheZeroProject-0.1.8-full.zip",
+ "notes": "Sector 02 + fixes"
 }
