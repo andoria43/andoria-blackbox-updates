@@ -1,7 +1,7 @@
 {
- "version": "0.1.6",
+ "version": "0.1.7",
  "engine": "4.7.1",
- "url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.6/TheZeroProject-0.1.6-update.zip",
- "full_url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.6/TheZeroProject-0.1.6-full.zip",
- "notes": "القطاع 01 — الطاقة والصيانة: مصعد الخدمة ينزل إلى القطاع، لغز توزيع الأحمال، الورشة وصندوق ناجي والمرنان، تمرين الصفيحة، ممر الصيانة، تسجيل ناجي. مركبة خدمة جديدة. إصلاح وميض وفجوات باب المصعد.\nSector 01 — power and maintenance; the resonator; a new van; lift door fixes."
+ "url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.7/TheZeroProject-0.1.7-update.zip",
+ "full_url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.7/TheZeroProject-0.1.7-full.zip",
+ "notes": "إصلاح نهائي لمصعد الخدمة: لا وميض في حواف الباب، الأبواب تدخل الحائط بالكامل، زر الاستدعاء يفتح ويغلق.\nService lift fixed for good: no edge flicker, doors fully inside the wall, call button opens and closes."
 }
