@@ -1,7 +1,9 @@
 {
- "version": "0.1.18",
+ "version": "0.1.19",
  "engine": "4.7.1",
- "url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.18/TheZeroProject-0.1.18-update.zip",
- "full_url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.18/TheZeroProject-0.1.18-full.zip",
- "notes": "voices + sounds + harder hints"
+ "url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.19/TheZeroProject-0.1.19-update.zip",
+ "full_url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.19/TheZeroProject-0.1.19-full.zip",
+ "notes": "voices setup",
+ "voices_ver": "33f1e3945c3b-525",
+ "voices_url": "https://github.com/andoria43/andoria-blackbox-updates/releases/download/zero-0.1.19/TheZeroProject-voices-33f1e3945c3b-525.zip"
 }
